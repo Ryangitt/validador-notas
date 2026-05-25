@@ -1,0 +1,41 @@
+for funcionario in range(1, 6):
+
+    print(f"\nCadastro do funcionário {funcionario}")
+
+    
+    senha_valida = False
+
+    
+    while senha_valida == False:
+
+        
+        senha = input("Digite a senha: ")
+        confirmacao = input("Confirme a senha: ")
+
+        
+        tamanho_valido = len(senha) >= 6
+
+        
+        senhas_iguais = senha == confirmacao
+
+        
+        if tamanho_valido and senhas_iguais:
+
+            print("Senha cadastrada com sucesso!")
+            senha_valida = True
+
+        else:
+
+            print("\nErro ao cadastrar senha!")
+
+            
+            if not tamanho_valido:
+                print("- A senha deve possuir no mínimo 6 caracteres.")
+
+            if not senhas_iguais:
+                print("- As senhas não coincidem.")
+
+            print("Tente novamente.\n")
+
+
+print("\nTodos os funcionários foram cadastrados com sucesso!")
